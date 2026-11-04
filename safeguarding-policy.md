@@ -57,7 +57,7 @@ description: How Wild Fig Research protects children, young people and adults at
 <p>All team members complete safeguarding induction and refresher training at least every two years, and the DSL completes advanced training at least every two years. This policy is reviewed every year, and after any serious incident or change in law or guidance.</p>
 
 <h2 class="h5 mt-4">Contact</h2>
-<p><strong>Safeguarding concerns:</strong> Al Mathers (Wild Fig Research DSL), <a href="tel:07960510754">07960510754</a>, <a href="mailto:al@wildfigresearch.org.uk">al@wildfigresearch.org.uk</a>. General enquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+<p><strong>Safeguarding concerns:</strong> Al Mathers (Wild Fig Research DSL) <a href="mailto:al@wildfigresearch.org.uk">al@wildfigresearch.org.uk</a>. General enquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
 
 <p class="fst-italic mb-1">Last reviewed: 4th November 2026.</p>
 <p class="fst-italic mb-1">Next review: 4th November 2027.</p>

@@ -75,6 +75,7 @@ p {
 
 #about-nav .nav-link,
 #projects-nav .nav-link,
+#policies-nav .nav-link,
 #workshop-nav .nav-link {
   color: var(--bs-secondary-color, #6c757d);
   padding: .3rem 0 .3rem .75rem;
@@ -85,6 +86,8 @@ p {
 #about-nav .nav-link:hover,
 #projects-nav .nav-link.active,
 #projects-nav .nav-link:hover,
+#policies-nav .nav-link.active,
+#policies-nav .nav-link:hover,
 #workshop-nav .nav-link.active,
 #workshop-nav .nav-link:hover {
   color: var(--bs-primary);

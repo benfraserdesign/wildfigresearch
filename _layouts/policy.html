@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<div class="row">
+  <div class="col-lg-3">
+    {% include policies-nav.html %}
+  </div>
+
+  <div class="col-lg-9">
+    <h1 class="mb-4">{{ page.heading | default: page.title }}</h1>
+    {{ content }}
+
+    {% assign policies = site.data.policies %}
+    {% assign current_index = nil %}
+    {% for policy in policies %}
+      {% if policy.url == page.url %}
+        {% assign current_index = forloop.index0 %}
+      {% endif %}
+    {% endfor %}
+
+    {% if current_index %}
+      {% assign prev_index = current_index | minus: 1 %}
+      {% assign next_index = current_index | plus: 1 %}
+      <nav class="d-flex justify-content-between border-top pt-4 mt-5" aria-label="Policies and statements navigation">
+        {% if current_index > 0 %}
+          <a class="text-decoration-none d-flex align-items-center gap-2 prev-next-link" href="{{ policies[prev_index].url }}"><i class="bi bi-chevron-left" aria-hidden="true"></i><span>{{ policies[prev_index].title }}</span></a>
+        {% else %}
+          <span></span>
+        {% endif %}
+        {% if next_index < policies.size %}
+          <a class="text-decoration-none d-flex align-items-center justify-content-end gap-2 prev-next-link ms-auto" href="{{ policies[next_index].url }}"><span class="text-end">{{ policies[next_index].title }}</span><i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+        {% endif %}
+      </nav>
+    {% endif %}
+  </div>
+</div>

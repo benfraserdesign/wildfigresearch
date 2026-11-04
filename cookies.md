@@ -1,11 +1,10 @@
 ---
-layout: default
+layout: policy
 title: Cookies
+heading: Cookie policy
 permalink: /cookies/
 description: Wild Fig Research's cookie policy — the cookies we use, including Google Analytics, and how to opt out.
 ---
-
-<h1 class="mb-4">Cookie policy</h1>
 
 <p>This site uses Google Analytics to help us understand how visitors use it, and sets one cookie of its own to remember that you've dismissed the cookie message.</p>
 

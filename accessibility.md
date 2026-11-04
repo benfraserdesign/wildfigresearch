@@ -1,11 +1,10 @@
 ---
-layout: default
+layout: policy
 title: Accessibility
+heading: Accessibility statement
 permalink: /accessibility/
 description: Wild Fig Research's accessibility statement and WCAG 2.1 AA commitment for this website.
 ---
-
-<h1 class="mb-4">Accessibility statement</h1>
 
 <p>Wild Fig Research is committed to making this website accessible to everyone, including people with disabilities. We aim to meet WCAG 2.1 AA standards.</p>
 

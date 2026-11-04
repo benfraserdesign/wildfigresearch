@@ -1,0 +1,8 @@
+<nav id="policies-nav" class="sticky-lg-top mb-4 mb-lg-0" style="top: 1.5rem;" aria-labelledby="policies-nav-heading">
+  <h2 id="policies-nav-heading" class="h6 text-uppercase text-brand fw-normal mb-2">Policies and statements</h2>
+  <ul class="nav flex-column">
+    {% for policy in site.data.policies %}
+    <li class="nav-item"><a class="nav-link{% if page.url == policy.url %} active{% endif %}" href="{{ policy.url }}">{{ policy.title }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>

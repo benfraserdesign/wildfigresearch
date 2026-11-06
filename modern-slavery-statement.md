@@ -29,5 +29,5 @@ description: Wild Fig Research's voluntary statement on preventing modern slaver
 <h2 class="h5 mt-4">Training and review</h2>
 <p>We will make sure our team knows the signs of modern slavery, particularly where work involves communities who may be at higher risk of exploitation. We review this statement every year, and it is approved by our directors.</p>
 
-<p class="fst-italic mb-1">Approved by the directors on 4th November.</p>
+<p class="fst-italic mb-1">Approved by the directors on 4th November 2026.</p>
 <p class="fst-italic">Signed: Al Mathers, Co-Director; Bryony Vince-Myers, Co-Director.</p>

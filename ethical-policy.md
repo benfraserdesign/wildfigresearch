@@ -45,7 +45,7 @@ description: The ethical principles and review processes that guide all research
 <p>Peer researchers receive training, support, fair payment and clear boundaries about their role. Their lived experience is valued as expertise, and we plan for the personal impact of researching topics close to their own lives.</p>
 
 <h2 class="h5 mt-4">Use of findings</h2>
-<p>We agree with partners at the outset how findings will be owned, shared and credited, in line with our <a href="/intellectual-property/">Intellectual property stance</a>. We aim to share findings back with participants and communities in accessible, creative formats.</p>
+<p>We agree with partners at the outset how findings will be owned, shared and credited, in line with our Intellectual property stance. We aim to share findings back with participants and communities in accessible, creative formats.</p>
 
 <h2 class="h5 mt-4">Conflicts of interest, complaints and concerns</h2>
 <p>We declare conflicts of interest and manage them openly. Anyone who is concerned about how we have conducted research can raise it with Bryony Vince-Myers (Wild Fig Research Ethics Lead) or at <a href="mailto:{{ site.email }}">{{ site.email }}</a>. We will acknowledge complaints within 5 working days and respond fully within 20 working days. If the complaint remains unresolved, we will help the person to raise it with the commissioning organisation or funder.</p>

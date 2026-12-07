@@ -144,6 +144,11 @@ p {
   object-position: bottom center;
 }
 
+/* Stands in for a project image: the card's accent colour at 20% */
+.card-img-placeholder {
+  background-color: color-mix(in srgb, var(--wf-card-accent) 20%, transparent);
+}
+
 .card-type-research {
   --wf-card-accent: var(--bs-primary);
 }

@@ -13,6 +13,8 @@ outputs:
     url: "https://www.youtube.com/watch?v=T4ty24CTyws"
   - label: "Download the visual output"
     url: "/assets/pdfs/meeting-people-where-they-are-co-producing-research-with-communities.pdf"
+  - label: "Read the Co-Pro Futures sector-wide recommendations"
+    url: "https://coprofutures.org/outputs/final-output"
 ---
 
 <p class="lead">This research, delivered with the <a href="https://coprofutures.org

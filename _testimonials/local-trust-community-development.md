@@ -12,4 +12,4 @@ logo: /assets/images/partners/local-trust.svg
 
 <p>It's been a real pleasure working with them. Thank you, Al and Bryony!</p>
 
-<p class="text-secondary">Local Trust</p>
+<p class="text-secondary">Megan Falck (Head of Programme, Local Trust)</p>
